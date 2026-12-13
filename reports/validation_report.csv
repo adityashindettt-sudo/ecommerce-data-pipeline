@@ -1,0 +1,11 @@
+check,invalid_records,status
+Missing order IDs,0,PASS
+Duplicate order IDs,0,PASS
+Negative product prices,0,PASS
+Negative freight values,0,PASS
+Negative payment values,0,PASS
+Invalid review scores,0,PASS
+Duplicate order item keys,0,PASS
+Duplicate payment keys,0,PASS
+Order items without matching orders,0,PASS
+Payments without matching orders,0,PASS
